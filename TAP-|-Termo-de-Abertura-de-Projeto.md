@@ -85,7 +85,7 @@ A definir
 
 ## 5 Considerações do Projeto
 ### 5.1 Riscos e Mitigações
-
+A definir
 
 ### 5.2 Suposições
 * Não há mudanças de equipe previstas
@@ -95,7 +95,7 @@ A definir
 - Alinhar toda a produção com a documentação da TAP;
 
 ## 6 Referências
-
+A definir
 
 
 
