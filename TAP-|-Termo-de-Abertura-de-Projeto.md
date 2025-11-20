@@ -5,6 +5,7 @@
 | Versão | Data | Encarregado | Observações |
 |--|--|--|--|
 | v0.1 | 19/11/2025 | [Edvan Alves](https://github.com/EdvanOAlves) | Criação de documento inicial |
+| v0.2 | 20/11/2025 | [Edvan Alves](https://github.com/EdvanOAlves) | Inclusão de responsabilidades, papeis e planejamento financeiro |
 
 # 1 Resumo Executivo
 1. Resumo Executivo
