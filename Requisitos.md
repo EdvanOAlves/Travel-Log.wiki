@@ -80,7 +80,7 @@ Conteúdo exibido no corpo na página de perfil quando selecionada a aba "Viagen
 - Uma exibição das viagens(Coleções) registradas naquele perfil, obedecendo aos filtros aplicados no item "Filtro"(RF003)
 - Quando no perfil do usuário, irá ser inserido um molde de viagem, com o texto "Registrar viagem", para o usuário poder iniciar o registro de uma nova viagem (RF008)
 - Ao clicar em uma viagem irá acessar uma lista dos logs associados a aquela viagem, exibindo o título dessa viagem, data de inicio e "fim" ao topo (A data de fim pode ser obtida pelo registro de log mais recente)
-- Será possível editar essa viagem nessa navegação detalhada
+- Será possível editar essa viagem nessa navegação detalhada (Alterar título, data de início e foto de thumbnail)
 - Se for uma viagem do usuário irá aparecer um molde de log com o texto "Novo Log", permitindo a criação de um molde já associado com aquela viagem selecionada
 
 ### RF007 Estatísticas
@@ -113,7 +113,7 @@ Ao clicar em um post na lista de viagens, no perfil do usuário ou na aba inicia
 - Descrição
 - Caso ele seja o autor do post, será possível editar ao clicar no ícone de um lápis(RF011)
 - Será possível curtir o post, a curtida ficará visível para outros usuários(RF012)
-- Será possível escrever e ler comentários em um post (RF012)
+- Será possível escrever e ler comentários em um post (RF012), os comentários irão incluir o nome de usuário e a foto de perfil do(a) autor(a), além de incluir data e hora de publicação (Ao clicar no nome de usuário ou foto de perfil o usuário será redirecionado para o perfil o autor)
 
 ### RF011: Edição de Posts
 
@@ -151,4 +151,3 @@ Alterar o nickname, senha e excluir a conta são funções que exigem uma verifi
 
 $$ Coisas que faltaram:
 - RnFs
-- Explicar melhor funcionamento de comentários, só falar de poder acessar o perfil de quem comentou
