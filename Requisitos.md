@@ -147,7 +147,7 @@ Painel para configurações avançadas da conta, permitindo ao usuário
 Alterar o nickname, senha e excluir a conta são funções que exigem uma verificação a mais, isso será abordado aqui:
 - A opção de excluir a conta irá exibir um painel perguntando se o usuário tem certeza, lembrar que excluir a conta irá apagar tudo associado a ela
 - Todas alterações chave irão exigir a senha atual do usuário
-- Após o usuário confirmar a solicitação na exclusão de conta e inserir a senha será informado que a exclusão da conta irá ocorrer daqui um mês, até lá a conta ficará inativa (todos os logs e coleções ocultos) e caso o usuário mude de ideia ele pode cancelar esta operação acessando a conta antes desse prazo no painel de configurações
-
+- Ao ser excluida a conta esta ficará inativa, inacessível para qualquer usuário, mas ainda será guardada no sistema (Os posts e comentários vão ficar invisiveis para outros usuários)
 $$ Coisas que faltaram:
 - RnFs
+- Revisar visualização e posts e comentários, incluir questão de conteúdo inativo
