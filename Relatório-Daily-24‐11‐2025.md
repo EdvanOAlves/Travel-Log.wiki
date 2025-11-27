@@ -22,6 +22,7 @@ Ainda fazendo a documentação, discutindo sobre tabelas no modelo lógico do Ba
 Continuar a documentação da API.
 
 ### Observações/Impedimentos:
+N/D
 
 ## João Victor
 ### O que foi feito:
