@@ -22,6 +22,7 @@ Resolvemos estudar comandos do git para utilizar um repositório para o projeto.
 Hoje irei mexer na documentação do projeto.
 
 ### Observações/Impedimentos:
+N/D
 
 ## João Victor
 ### O que foi feito:
