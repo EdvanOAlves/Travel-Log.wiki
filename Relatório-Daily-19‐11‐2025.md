@@ -16,10 +16,13 @@
 
 ## Gabriel Lacerda
 ### O que foi feito:
+Deixamos o responsável pelo front continuando as prototipagem das telas, mas ainda foi feito uma verificação continua durante o processo.
 
 ### O que vai ser feito:
+Vamos discutir sobre o modelo conceitual do banco de dados.
 
 ### Observações/Impedimentos:
+N/D
 
 ## João Victor
 ### O que foi feito:
