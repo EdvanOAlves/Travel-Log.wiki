@@ -16,10 +16,13 @@
 
 ## Gabriel Lacerda
 ### O que foi feito:
+Alterações no modelo lógico do banco de dados devido discussões anteriores.
 
 ### O que vai ser feito:
+Atualizando no documentação da API, iniciando API-FAKE
 
 ### Observações/Impedimentos:
+N/D
 
 ## João Victor
 ### O que foi feito:
