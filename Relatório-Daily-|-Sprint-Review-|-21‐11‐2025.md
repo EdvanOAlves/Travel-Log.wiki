@@ -32,4 +32,4 @@ N/D
 ### Observações/Impedimentos:
 
 Comentários adicionais:
-Nessa semana, foi feito o escopo inicial do projeto, toda documentação, e requisitos foram alinhados com o cliente, cada um já iniciou o desenvolvimento de suas partes do projeto.
+Nessa semana, foi feito o escopo inicial do projeto, toda documentação ainda está sendo feita e revisada.
