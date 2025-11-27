@@ -16,10 +16,10 @@
 
 ## Gabriel Lacerda
 ### O que foi feito:
-Ainda fazendo a documentação, dando inicio a camada de modelagem das tabelas do Banco de Dados.
+Ainda fazendo a documentação, discutindo sobre tabelas no modelo lógico do Banco de Dados.
 
 ### O que vai ser feito:
-
+Continuar a documentação da API.
 
 ### Observações/Impedimentos:
 
