@@ -16,8 +16,10 @@
 
 ## Gabriel Lacerda
 ### O que foi feito:
+Ainda fazendo a documentação, dando inicio a camada de modelagem das tabelas do Banco de Dados.
 
 ### O que vai ser feito:
+
 
 ### Observações/Impedimentos:
 
