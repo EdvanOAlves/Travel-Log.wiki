@@ -26,9 +26,12 @@ N/D
 
 ## João Victor
 ### O que foi feito:
+Inicie a estruturação e estilização da página de login para mobile
 
 ### O que vai ser feito:
+Iniciar os testes de responsividades nos demais dispositivos Mobile
 
 ### Observações/Impedimentos:
+N/D
 
 Comentários adicionais:
