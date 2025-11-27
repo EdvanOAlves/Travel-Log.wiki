@@ -30,8 +30,10 @@ N/D
 
 ## João Victor
 ### O que foi feito:
+Foi testado a responsividade da tela de login e estilização do layout para desktop
 
 ### O que vai ser feito:
+Será iniciado a estilização do footer e o teste de responsividade, juntamente com a implementação da tela com JavaScript
 
 ### Observações/Impedimentos:
 
