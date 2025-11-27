@@ -2,10 +2,31 @@
 
 ## Documentação do Projeto
 
-- [Termo de Abertura do Projeto](https://github.com/EdvanOAlves/Travel-Log/wiki/Requisitos)
-- [Documento de Levantamento de Requisitos](https://github.com/EdvanOAlves/Travel-Log/wiki/Requisitos)
+[Termo de Abertura do Projeto](https://github.com/EdvanOAlves/Travel-Log/wiki/Requisitos)
+
+[Documento de Levantamento de Requisitos](https://github.com/EdvanOAlves/Travel-Log/wiki/Requisitos)
 
 ## Relatórios de Daily Scrums
-- [Relatório Daily 17/11/2025](https://github.com/EdvanOAlves/Travel-Log/wiki/Relat%C3%B3rio--Daily-17%E2%80%9011%E2%80%902025)
+### Semana 1
+
+[Relatório Daily 17/11/2025](https://github.com/EdvanOAlves/Travel-Log/wiki/Relat%C3%B3rio--Daily-17%E2%80%9011%E2%80%902025)
+
+[Relatório Daily 18/11/2025](https://github.com/EdvanOAlves/Travel-Log/wiki/Relat%C3%B3rio-Daily-18%E2%80%9011%E2%80%902025)
+
+[Relatório Daily 19/11/2025](https://github.com/EdvanOAlves/Travel-Log/wiki/Relat%C3%B3rio-Daily-19%E2%80%9011%E2%80%902025)
+
+[Relatório Daily 20/11/2025](https://github.com/EdvanOAlves/Travel-Log/wiki/Relat%C3%B3rio-Daily-20%E2%80%9011%E2%80%902025)
+
+[Relatório Daily 21/11/2025](https://github.com/EdvanOAlves/Travel-Log/wiki/Relat%C3%B3rio-Daily-21%E2%80%9011%E2%80%902025)
+
+### Semana 2
+
+[Relatório Daily 24/11/2025](https://github.com/EdvanOAlves/Travel-Log/wiki/Relat%C3%B3rio-Daily-24%E2%80%9011%E2%80%902025)
+
+[Relatório Daily 25/11/2025](https://github.com/EdvanOAlves/Travel-Log/wiki/Relat%C3%B3rio-Daily-25%E2%80%9011%E2%80%902025)
+
+[Relatório Daily 26/11/2025](https://github.com/EdvanOAlves/Travel-Log/wiki/Relat%C3%B3rio-Daily-26%E2%80%9011%E2%80%902025)
+
+[Relatório Daily 27/11/2025](https://github.com/EdvanOAlves/Travel-Log/wiki/Relat%C3%B3rio-Daily-27%E2%80%9011%E2%80%902025)
 
 ---
