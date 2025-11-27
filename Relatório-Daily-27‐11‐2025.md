@@ -16,8 +16,10 @@
 
 ## Gabriel Lacerda
 ### O que foi feito:
+Resolvemos estudar comandos do git para utilizar um repositório para o projeto.
 
 ### O que vai ser feito:
+Hoje irei mexer na documentação do projeto.
 
 ### Observações/Impedimentos:
 
