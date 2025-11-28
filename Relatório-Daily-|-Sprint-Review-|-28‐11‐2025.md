@@ -16,8 +16,10 @@
 
 ## Gabriel Lacerda
 ### O que foi feito:
+Inicio da programação da API
 
 ### O que vai ser feito:
+Persistência de dados da tabela usuários, camada de validação de dados, e arquivo de rotas
 
 ### Observações/Impedimentos:
 
@@ -29,3 +31,4 @@
 ### Observações/Impedimentos:
 
 Comentários adicionais:
+Esta sprint teve como foco principal a criação e consolidação da documentação em todas as áreas do projeto. Realizamos o levantamento detalhado dos requisitos junto ao cliente e produzimos a documentação completa do projeto, da API, e os modelos conceitual e lógico do Banco de Dados. Além disso, aplicamos Design Thinking para a prototipagem inicial das telas. Embora estejamos cientes de que ajustes na documentação ainda possam ocorrer, já estabelecemos uma base sólida e bem descritiva dos requisitos e do escopo do cliente.
