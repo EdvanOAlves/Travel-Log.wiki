@@ -32,4 +32,3 @@ N/D
 ### Observações/Impedimentos:
 
 Comentários adicionais:
-Nessa semana, foi feito o escopo inicial do projeto, toda documentação ainda está sendo feita e revisada.
