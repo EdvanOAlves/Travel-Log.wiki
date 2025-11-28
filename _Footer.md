@@ -6,6 +6,8 @@
 
 [Documento de Levantamento de Requisitos](https://github.com/EdvanOAlves/Travel-Log/wiki/Requisitos)
 
+[Arquitetura Banco de Dados](https://github.com/EdvanOAlves/Travel-Log/wiki/Arquitetura-Banco-de-Dados) 
+
 ## Relatórios de Daily Scrums
 ### Semana 1
 
