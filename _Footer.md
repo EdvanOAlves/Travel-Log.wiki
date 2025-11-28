@@ -19,7 +19,7 @@
 
 [Relatório Daily 20/11/2025](https://github.com/EdvanOAlves/Travel-Log/wiki/Relat%C3%B3rio-Daily-20%E2%80%9011%E2%80%902025)
 
-[Relatório Daily 21/11/2025](https://github.com/EdvanOAlves/Travel-Log/wiki/Relat%C3%B3rio-Daily-%7C-Sprint-Review-%7C-21%E2%80%9011%E2%80%902025)
+[Relatório Daily 21/11/2025](https://github.com/EdvanOAlves/Travel-Log/wiki/Relat%C3%B3rio-Daily-21%E2%80%9011%E2%80%902025)
 
 ### Semana 2
 
