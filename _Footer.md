@@ -2,7 +2,7 @@
 
 ## Documentação do Projeto
 
-[Termo de Abertura do Projeto](https://github.com/EdvanOAlves/Travel-Log/wiki/Requisitos)
+[Termo de Abertura do Projeto](https://github.com/EdvanOAlves/Travel-Log/wiki/TAP-%7C-Termo-de-Abertura-de-Projeto)
 
 [Documento de Levantamento de Requisitos](https://github.com/EdvanOAlves/Travel-Log/wiki/Requisitos)
 
@@ -19,7 +19,7 @@
 
 [Relatório Daily 20/11/2025](https://github.com/EdvanOAlves/Travel-Log/wiki/Relat%C3%B3rio-Daily-20%E2%80%9011%E2%80%902025)
 
-[Relatório Daily 21/11/2025](https://github.com/EdvanOAlves/Travel-Log/wiki/Relat%C3%B3rio-Daily-21%E2%80%9011%E2%80%902025)
+[Relatório Daily | Sprint Review 21/11/2025](https://github.com/EdvanOAlves/Travel-Log/wiki/Relat%C3%B3rio-Daily-21%E2%80%9011%E2%80%902025)
 
 ### Semana 2
 
