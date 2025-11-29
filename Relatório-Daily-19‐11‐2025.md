@@ -8,11 +8,13 @@
 
 ## Edvan Alves
 ### O que foi feito:
+Defini os requisitos de usuário e dei inicio ao documento de TAP(Termo de Abertura de Projeto)
 
 ### O que vai ser feito:
+Irei dar continuidade a elaboração da TAP e irei discutir o modelo conceitual do banco de dados
 
 ### Observações/Impedimentos:
-
+N/D
 
 ## Gabriel Lacerda
 ### O que foi feito:
