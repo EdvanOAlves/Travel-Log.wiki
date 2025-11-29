@@ -8,11 +8,13 @@
 
 ## Edvan Alves
 ### O que foi feito:
+Revisão no documento de requisitos, publicação da versão 0.2 da TAP, apresentei uma alternativa para lidar com locais
 
 ### O que vai ser feito:
+Revisões no documento de protótipo e revisão do modelo lógico
 
 ### Observações/Impedimentos:
-
+N/D
 
 ## Gabriel Lacerda
 ### O que foi feito:
