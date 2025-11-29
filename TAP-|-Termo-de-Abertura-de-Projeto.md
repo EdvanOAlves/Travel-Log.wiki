@@ -6,6 +6,7 @@
 |--|--|--|--|
 | v0.1 | 19/11/2025 | [Edvan Alves](https://github.com/EdvanOAlves) | Criação de documento inicial |
 | v0.2 | 20/11/2025 | [Edvan Alves](https://github.com/EdvanOAlves) | Inclusão de responsabilidades, papeis e planejamento financeiro |
+| v1.0 | 28/11/2025 | [Edvan Alves](https://github.com/EdvanOAlves) | Inclusão de Milestones |
 
 # 1 Resumo Executivo
 1. Resumo Executivo
@@ -102,7 +103,6 @@ Responsável: SENAI
 | Concepção | Protótipo Alta Fidelidade em Figma, Modelo Conceitual e Lógico do Banco de dados |
 | Desenvolvimento | Desenvolvimento do CRUD, Montagem das páginas, estilização e responsividade, construção do banco de dados (Tabelas, triggers e procedures). |
 | Publicação | Realização do deploy e finalização da documentação |
-| Aperfeiçoamento Contínuo | Ajustes, melhorias visuais e técnicas, atualização do conteúdo e manutenção do projeto ao longo do tempo. |
 
 
 ### 4.2 Cronograma
@@ -112,9 +112,19 @@ Semana | Etapa / Atividade | Descrição | Entregável Principal
 1 | Iniciação e Planejamento | Criação do repositório no GitHub, Elaboração da TAP, Levantamento de Requisitos, definição das Issues, Milestones e prazos. | Repositório configurado, TAP concluída e designação de responsáveis.
 2 | Concepção | Montagem do protótipo de alta fidelidade em Figma, construção dos modelos conceituais e lógicos do Banco de Dados. | Protótipos de layouts mobile e desktop do sistema, documentação revisada e aprovada por todos os colaboradores do projeto
 3 | Desenvolvimento | Desenvolvimento das funções CRUD, Montagem das páginas, estilização e responsividade, construção do banco de dados (Tabelas, triggers e procedures). | Primeira versão funcional da página.
-4 | Publicação e Aperfeiçoamento | Deploy final, revisão e ajustes finais do projeto | Página publicada e revisada, versão final disponível publicamente e documentação finalizada.
+4 | Publicação e Aperfeiçoamento | Integração, deploy final, revisão e ajustes finais do projeto | Página publicada e revisada, versão final disponível publicamente e documentação finalizada.
 
-### 4.3 Planejamento Financeiro
+### 4.3 Milestones
+
+Milestone | Entregáveis | prazo
+-- | -- | --
+Preparo/Planejamento e Documentação inicial| TAP, Requisitos, Protótipo de baixa fidelidade | 21/11/2025 | 
+Concepção/Arquitetura | Protótipo de alta fidelidade, Modelagem do Banco de dados, documentação Swagger inicial. | 28/11/2025 |
+Desenvolvimento de Funcionalidades| Scripts SQL, Métodos Crud, Páginas front-end com estilização e responsividade | 03/12/2025 |
+Final Deploy | Integração de back com Front-end, serviços devidamente hospedados, localmente ou em nuvem | 11/12/2025 |
+
+
+### 4.4 Planejamento Financeiro
 O custo do projeto será calculado levando em consideração 3 premissas:
 - Tempo fixo de desenvolvimento de 4 semanas, sendo uma média de 21 horas de trabalho semanalmente para cada desenvolvedor;
 - Escopo do software definido com base no tempo determinado de trabalho;
