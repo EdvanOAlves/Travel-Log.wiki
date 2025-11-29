@@ -11,7 +11,7 @@
 Revisão no documento de requisitos, publicação da versão 0.2 da TAP, apresentei uma alternativa para lidar com locais
 
 ### O que vai ser feito:
-Revisões no documento de protótipo e revisão do modelo lógico
+Revisões nos documentos para incluírem o novo fluxo
 
 ### Observações/Impedimentos:
 N/D
