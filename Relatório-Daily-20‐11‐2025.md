@@ -11,7 +11,7 @@
 Dei continuidade no desenvolvimento da TAP, publicando a versão 0.1 em GitHub Wiki, identifiquei os requisitos funcionais essenciais para atender aos requisitos de usuário, elaborei o modelo conceitual do banco de dados e fiz a primeira versão do modelo lógico
 
 ### O que vai ser feito:
-Irei dar continuidade no levantamento de requisitos para publicação na wiki e darei continuidade na TAP
+Irei dar continuidade no levantamento de requisitos para publicação na wiki e TAP
 
 
 ### Observações/Impedimentos:
