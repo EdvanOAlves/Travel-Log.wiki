@@ -8,11 +8,13 @@
 
 ## Edvan Alves
 ### O que foi feito:
+Recebemos o tema, organizamos os grupos, iniciamos o processo de design thinking
 
 ### O que vai ser feito:
+Revisões no protótipo, irei dar inicio ao documento de TAP e a documentação oficial dos requisitos de usuário
 
 ### Observações/Impedimentos:
-
+N/D
 
 ## Gabriel Lacerda
 ### O que foi feito:
