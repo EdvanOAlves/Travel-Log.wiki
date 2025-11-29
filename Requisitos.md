@@ -57,11 +57,12 @@ Junto da linha do tempo existirão elementos de acesso para facilitar a navegaç
 ### RF003: Menu de Navegação
 Uma aba de navegação aside que ficará disponível em todas as páginas após o login, contendo botões de acesso rápido:
 - Home: Retorno a homepage
-- Likes: Acesso aos posts curtidos (RF012)
-- Favorites: Acesso aos posts favoritados pelo usuário (RF01)
-- Filter: Menu expansível que permitirá exibir apenas os posts que atendam a um intervalo de tempo, localização e/ou tipo de viagem inserido pelo usuário
-- Ícone de usuário: para ir ao perfil do próprio usuário (RF004)
-- Ícone de Engrenagem: Para acessar as configurações do usuário
+- Curtidos: Acesso aos posts curtidos (RF012)
+- Favoritos: Acesso aos posts favoritados pelo usuário (RF01)
+- Filtro: Menu expansível que permitirá exibir apenas os posts que atendam a um intervalo de tempo, localização e/ou tipo de viagem inserido pelo usuário
+- Container de configurações: campo clicável para acessar a aba de configurações do usuário()
+Ícone de usuário: para ir ao perfil do próprio usuário (RF004)
+- Ícone de Engrenagem: Para acessar as configurações do usuário(RF014)
 
 ### RF004: Página de Perfil
 O sistema terá uma página para o perfil de usuário, onde ele poderá visualizar as viagens e logs(posts), nessa página irá conter
@@ -121,15 +122,14 @@ Ao acessar a edição de um post o usuário poderá:
 - Alterar A viagem a qual aquele post está associado
 - Adicionar ou excluir imagens, vídeos, fotos
 - Editar descrição
-- Alterar localização?
 - Excluir post
 
 ### RF012: Conexão entre usuários
 O sistema deverá possibilitar conexão entre usuários, permitindo interatividade, incluindo:
 - Visualizar diários públicos de outros viajantes
 - Seguir usuários para receber no feed inicial as novas postagens
-- Opção de curtir as postagens públicas de outros usuários e incluir uma contagem de likes nos posts*
-- Permitir comentários em diários públicos
+- Opção de curtir as postagens públicas de outros usuários e incluir uma contagem de likes nos posts
+- Permitir comentários em diários públicos, estes poderão ser visualizados ao abrir detalhes de posts(RF010)
 - Opção de favoritar postagens de outros usuários e acessar como uma lista (RF013)
 
 ### RF013: Lista de Favoritos
@@ -139,15 +139,63 @@ Visualização de logs anteriormente favoritados pelo usuário, exibindo estes e
 Painel para configurações avançadas da conta, permitindo ao usuário
 - Alterar foto de perfil
 - Editar descrição (Com limite de 250 caracteres)
-- Alterar o Nickname (Alteração chave, será redirecionado (RF015)
-- Alterar a senha? (Alteração chave, será redirecionado (RF015)
-- Excluir a conta (Alteração chave, será redirecionado (RF015)
+- Alterar o Nickname (Alteração chave, será redirecionado (RF015))
+- Alterar a senha (Alteração chave, será redirecionado (RF015))
+- Excluir a conta (Alteração chave, será redirecionado (RF015))
 
 ### RF015: Alterações chave
 Alterar o nickname, senha e excluir a conta são funções que exigem uma verificação a mais, isso será abordado aqui:
 - A opção de excluir a conta irá exibir um painel perguntando se o usuário tem certeza, lembrar que excluir a conta irá apagar tudo associado a ela
 - Todas alterações chave irão exigir a senha atual do usuário
-- Ao ser excluida a conta esta ficará inativa, inacessível para qualquer usuário, mas ainda será guardada no sistema (Os posts e comentários vão ficar invisiveis para outros usuários)
-$$ Coisas que faltaram:
-- RnFs
-- Revisar visualização e posts e comentários, incluir questão de conteúdo inativo
+- Ao ser excluída a conta esta ficará inativa, inacessível para qualquer usuário, mas ainda será guardada no sistema (Os posts e comentários vão ficar invisíveis para outros usuários)
+
+
+# Requisitos Não Funcionais
+
+### RNF001 – Desempenho e Tempo de Resposta
+- O sistema deve carregar a HomePage em até **3 segundos** em condições normais de uso.  
+- A abertura de modais deve ocorrer em no máximo **1 segundo**.  
+- Requisições de listagem de posts e viagens devem retornar resultados em até **2 segundos**.
+
+### RNF002 – Usabilidade e Experiência do Usuário
+- A interface deve ser simples, intuitiva e com navegação consistente entre páginas.  
+- Ações como curtir, favoritar, seguir e criar posts devem ser identificáveis por ícones claros.  
+- Deve haver padronização de cores, fontes e espaçamentos.
+
+### RNF003 – Acessibilidade
+- Todos os botões devem ter texto ou ícones com significados claros.  
+- O sistema deve garantir contraste adequado entre texto e fundo.
+
+### **RNF004 – Segurança de Acesso**
+- Entradas do usuário devem ser validadas para evitar SQL Injection e XSS.  
+- Apenas usuários autenticados podem acessar páginas internas.  
+
+### RNF005 – Privacidade e Controle de Dados
+- Posts e viagens definidos como privados devem ser inacessíveis para outros usuários.  
+- Conteúdo associado a contas excluídas deve ficar invisível ao público.  
+- Dados sensíveis (senha e email) nunca devem ser exibidos.
+
+### RNF006 – Manutenabilidade 
+- O código deve ser organizado em camadas e padrões como componentes reutilizáveis, pastas organizadas e comentários em pontos críticos.  
+- O repositório deve conter documentação detalhando o funcionamento (README, pasta /docs, etc).  
+
+### RNF007 – Confiabilidade
+- O sistema deve exibir mensagens de erro amigáveis ao usuário quando falhas ocorrerem.  
+- Operações sensíveis devem exigir confirmação.  
+- Upload de mídia deve permitir reenvio em caso de falha.
+
+### RNF008 – Disponibilidade
+- A aplicação deve estar disponível durante os testes e apresentação final.  
+- Deve ser hospedada em ambiente estável (Railway, Vercel, Render ou local).
+
+### RNF009 – Portabilidade
+- Deve funcionar nos navegadores modernos (Chrome, Firefox, Edge).  
+- O layout deve ser responsivo, funcionando em desktop e mobile básico (mínimo 375px de largura).
+
+### RNF010 – Escalabilidade
+- Não precisa suportar alta demanda, mas deve permitir adição futura de usuários sem reescrita completa.  
+- Tabelas devem ter índices básicos (id, email, nickname).
+
+### RNF011 – Qualidade do Código
+- Commits devem ser claros e organizados.  
+- Convenções de nomes devem ser consistentes.
