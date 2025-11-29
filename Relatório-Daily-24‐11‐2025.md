@@ -11,7 +11,7 @@
 Revisão na documentação para incluir o novo fluxo de uso de funcionalidades
 
 ### O que vai ser feito:
-Análise do protótipo de alta fidelidade, encaminhar feedback e auxiliar com alterações menores, teve uma reunião com o setor de back-end em questão do registros de locais, foi decidido que iremos tirar nossas dúvidas amanhã e fiquei de preparar as soluções pensadas para o consultor(professor)
+Análise do protótipo de alta fidelidade, teve uma reunião com o setor de back-end em questão do registros de locais, foi decidido que iremos tirar nossas dúvidas amanhã e fiquei de preparar as soluções pensadas para o consultor(professor)
 
 
 ### Observações/Impedimentos:
