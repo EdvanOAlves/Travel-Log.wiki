@@ -14,12 +14,14 @@
 - Log pertence a Viagem
 - Log possui localidade
 - Usuário cria comentario em Log
+- Usuário segue usuário
 
-<img width="1119" height="407" alt="TraveLog Modelo Conceitual" src="https://github.com/user-attachments/assets/c86c1ce5-db87-4945-9883-8d63e3488e97" />
+<img width="1400" height="560" alt="TraveLog Modelo Conceitual" src="https://github.com/user-attachments/assets/10e4a2e0-232d-4b7b-826b-7586d2597b05" />
 
 # Modelo Lógico
 
 ### tbl_usuario
+
 - [PK] id
 - nome
 - apelido
@@ -28,7 +30,7 @@
 - telefone
 - senha
 - data_cadastro
-- link_foto_perfil
+- foto_perfil
 - descricao
 - status
 
@@ -48,7 +50,7 @@
 - titulo
 - data_inicio
 - data_fim
-- link_thumbnail
+- thumbnail
 - [FK] usuario_id
 - [FK] tipo_viagem_id
 
@@ -92,9 +94,8 @@
 ### tbl_seguidor
 - [PK] id
 - data_hora_inicio
-- [FK] seguido_id
+- [FK] usuario_id
 - [FK] seguidor_id
 
-<img width="1903" height="798" alt="TraveLog Modelo Logico" src="https://github.com/user-attachments/assets/79d06dc9-5444-492d-83cb-596f0a3a533a" />
-
+<img width="2000" height="1120" alt="TraveLog Modelo Logico" src="https://github.com/user-attachments/assets/a28338bb-5853-4cf4-8645-655b83653d54" />
 
