@@ -26,12 +26,14 @@ N/D
 
 ## João Victor
 ### O que foi feito:
+Dei início ao desenvolvimento da página Home do web-site
 
 
 ### O que vai ser feito:
+Irei testar as responsividades em dispositivos mobile e para tablet
 
 ### Observações/Impedimentos:
-
+N/D
 
 ## METAS DA SPRINT
 
