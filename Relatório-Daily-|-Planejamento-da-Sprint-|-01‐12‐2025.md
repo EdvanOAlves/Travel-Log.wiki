@@ -1,0 +1,50 @@
+## Relatório de Daily 27/11/2025
+
+### Participantes
+@EdvanOAlves
+@GabrielPKTN
+@JoaoMoraes28
+
+
+## Edvan Alves
+### O que foi feito:
+Finalizei a migração dos meus dados de daily, retomei o desenvolvimento dos scripts SQL
+
+### O que vai ser feito:
+Irei dar continuidade a criação de Scripts SQL solicitados pelo back-end
+
+### Observações/Impedimentos:
+N/D
+
+## Gabriel Lacerda
+### O que foi feito:
+
+### O que vai ser feito:
+
+
+### Observações/Impedimentos:
+N/D
+
+## João Victor
+### O que foi feito:
+
+
+### O que vai ser feito:
+
+### Observações/Impedimentos:
+
+
+## METAS DA SPRINT
+
+### Vídeo do sistema em funcionamento
+**Entrega:** 05/12/2025
+Entregáveis:
+- Integração de back-end, front-end e banco de dados
+- Interface conectada com acesso aos métodos CRUD
+
+### Deploy
+**Entrega:** 12/12/2025
+Entregáveis
+- Sistemas hospedados em nuvens
+- Documentação finalizada
+
