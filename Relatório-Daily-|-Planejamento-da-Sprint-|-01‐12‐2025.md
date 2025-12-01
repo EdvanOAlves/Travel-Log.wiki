@@ -11,7 +11,7 @@
 Finalizei a migração dos meus dados de daily, retomei o desenvolvimento dos scripts SQL
 
 ### O que vai ser feito:
-Irei dar continuidade a criação de Scripts SQL solicitados pelo back-end
+Irei dar continuidade a criação de Scripts SQL solicitados pelo back-end e realizar testes dos scripts já existentes
 
 ### Observações/Impedimentos:
 N/D
@@ -23,7 +23,6 @@ N/D
 
 
 ### Observações/Impedimentos:
-N/D
 
 ## João Victor
 ### O que foi feito:
