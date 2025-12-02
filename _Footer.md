@@ -37,6 +37,6 @@
 
 [Relatório Daily | Planejamento de Sprint 01/12/2025](https://github.com/EdvanOAlves/Travel-Log/wiki/Relat%C3%B3rio-Daily-%7C-Planejamento-da-Sprint-%7C-01%E2%80%9012%E2%80%902025)
 
-[]
+[Relatório Daily 02‐12‐2025](https://github.com/EdvanOAlves/Travel-Log/wiki/Relat%C3%B3rio-Daily--02%E2%80%9012%E2%80%902025)
 
 ---
