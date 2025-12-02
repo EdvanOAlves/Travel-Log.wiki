@@ -36,7 +36,7 @@ Irei revisar a responsividades dos elementos. Após isso irei dar início a cria
 ### Observações/Impedimentos:
 N/D
 
-Comentários adicionais:
+## Comentários adicionais:
 Realizamos uma reunião para discutir os procedimentos (procedures) e triggers necessários para o funcionamento completo do banco de dados. Durante a reunião, as responsabilidades pelas tabelas e seus respectivos recursos foram distribuídas da seguinte forma::
 
 ### Edvan Alves
