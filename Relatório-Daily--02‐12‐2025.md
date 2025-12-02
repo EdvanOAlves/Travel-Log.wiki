@@ -25,9 +25,12 @@ Procedures, triggers e views do BD
 
 ## João Victor
 ### O que foi feito:
+Dei continuidade na estilização da página Home
 
 ### O que vai ser feito:
+Irei revisar a responsividades dos elementos. Após isso irei dar início a criação de triggers e procedures no Banco de Dados
 
 ### Observações/Impedimentos:
+N/D
 
 Comentários adicionais:
