@@ -18,9 +18,10 @@ N/D
 
 ## Gabriel Lacerda
 ### O que foi feito:
+Entrega da camada de modelagem de seguidores
 
 ### O que vai ser feito:
-
+Integração de dados de seguidores no retorno de dados de usuário
 
 ### Observações/Impedimentos:
 
