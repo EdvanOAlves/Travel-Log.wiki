@@ -28,9 +28,12 @@ N/D
 
 ## João Victor
 ### O que foi feito:
+Realizei revisões no protótipo do design thinking
 
 ### O que vai ser feito:
+Irei iniciar a prototipagem de alta fidelidade
 
 ### Observações/Impedimentos:
+N/D
 
 Comentários adicionais:
