@@ -29,8 +29,10 @@ N/D
 
 ## João Victor
 ### O que foi feito:
+Continuei na prototipagem das telas Mobile do perfil do Usuário
 
 ### O que vai ser feito:
+Irei finalizar a tela de usuário para Mobile e iniciar a prototipagem do Tablet
 
 ### Observações/Impedimentos:
 
