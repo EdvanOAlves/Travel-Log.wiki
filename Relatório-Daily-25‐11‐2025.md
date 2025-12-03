@@ -30,9 +30,12 @@ N/D
 
 ## João Victor
 ### O que foi feito:
+Irei dar continuidade na prototipagem das telas do Tablet
 
 ### O que vai ser feito:
+Finalizarei hoje a prototipagem e revisão de todas as telas
 
 ### Observações/Impedimentos:
+N/D
 
 Comentários adicionais:
