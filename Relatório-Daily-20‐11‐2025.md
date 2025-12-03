@@ -29,9 +29,12 @@ N/D
 
 ## João Victor
 ### O que foi feito:
+Irei iniciar a prototipagem de alta fidelidade no Figma
 
 ### O que vai ser feito:
+Irei revisar as telas de dispositivo Desktop
 
 ### Observações/Impedimentos:
+N/D
 
 Comentários adicionais:
