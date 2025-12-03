@@ -24,8 +24,10 @@ Irei dar continuidade a criação desses scripts, incluindo realizar testes, cor
 
 ## João Victor
 ### O que foi feito:
+Foi criado a Procedure de curtidas, favoritos e países, e suas triggers. Também testei a responsividade d tela de Home e finalizei algumas estilizações
 
 ### O que vai ser feito:
+Será feito as procedures restantes e dar início a tela de perfil de usuário
 
 ### Observações/Impedimentos:
 N/D
