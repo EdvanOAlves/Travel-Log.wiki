@@ -28,9 +28,12 @@ N/D
 
 ## João Victor
 ### O que foi feito:
+Contribui para a estruturação do design thinking
 
 ### O que vai ser feito:
+Irei realizar uma revisão da prototipagem de baixa fidelidade
 
 ### Observações/Impedimentos:
+N/D
 
 Comentários adicionais:
