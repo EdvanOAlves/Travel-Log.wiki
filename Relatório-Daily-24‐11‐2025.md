@@ -35,5 +35,6 @@ Continuei na prototipagem das telas Mobile do perfil do Usuário
 Irei finalizar a tela de usuário para Mobile e iniciar a prototipagem do Tablet
 
 ### Observações/Impedimentos:
+N/D
 
 Comentários adicionais:
