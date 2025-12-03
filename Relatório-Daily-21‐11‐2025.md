@@ -28,9 +28,12 @@ N/D
 
 ## João Victor
 ### O que foi feito:
+Hoje finalizei a prototipagem de alta fidelidade para dispositivos Desktop
 
 ### O que vai ser feito:
+Irei iniciar a prototipagem para dispositivos Mobile
 
 ### Observações/Impedimentos:
+N/D
 
 Comentários adicionais:
