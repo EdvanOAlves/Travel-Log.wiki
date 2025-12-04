@@ -17,8 +17,10 @@ Irei dar continuidade a criação desses scripts, incluindo realizar testes, cor
 
 ## Gabriel Lacerda
 ### O que foi feito:
+Entrega de scripts de procedures e triggers de viagem
 
 ### O que vai ser feito:
+Entrega de scripts de procedures e triggers de log, midia, local
 
 ### Observações/Impedimentos:
 
