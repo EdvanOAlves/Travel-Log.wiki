@@ -25,9 +25,11 @@ Entrega de scripts de procedures e triggers de usuário
 
 ## João Victor
 ### O que foi feito:
+Hoje testei os scripts das procedures e triggers, e dei continuidade no desenvolvimento da tela da Home
 
 ### O que vai ser feito:
+Será finalizado a estruturação e estilização do Log em destaque
 
 ### Observações/Impedimentos:
-
+N/D
 Comentários adicionais:
