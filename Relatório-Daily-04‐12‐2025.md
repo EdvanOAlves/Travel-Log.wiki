@@ -8,11 +8,12 @@
 
 ## Edvan Alves
 ### O que foi feito:
+Entrega de scripts de procedures de logs, seguidores e comentários 
 
 ### O que vai ser feito:
+Completar procedur restante de seguidores/Revisões e correções das procedures/ Inicio do desenvolvimento de model
 
 ### Observações/Impedimentos:
-
 
 ## Gabriel Lacerda
 ### O que foi feito:
