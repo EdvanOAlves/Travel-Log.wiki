@@ -1,4 +1,4 @@
-## Relatório de Daily 24/11/2025
+## Relatório de Daily 04/12/2025
 
 ### Participantes
 @EdvanOAlves
@@ -11,7 +11,7 @@
 Entrega de scripts de procedures de logs, seguidores e comentários 
 
 ### O que vai ser feito:
-Completar procedur restante de seguidores/Revisões e correções das procedures/ Inicio do desenvolvimento de model
+Completar procedure restante de seguidores/Revisões e correções das procedures anteriores/Inicio do desenvolvimento de model
 
 ### Observações/Impedimentos:
 
