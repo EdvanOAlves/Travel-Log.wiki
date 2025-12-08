@@ -1,4 +1,4 @@
-## Relatório de Daily 02/12/2025
+## Relatório de Daily 03/12/2025
 
 ### Participantes
 @EdvanOAlves
