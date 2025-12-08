@@ -8,10 +8,10 @@
 
 ## Edvan Alves
 ### O que foi feito:
-Entrega de scripts de procedures adicionais e revisão de outros scripts
+Entrega de scripts de procedures adicionais, revisão de outros scripts e dei inicio ao desenvolvimento da camada de modelagem do CRUD de Logs
 
 ### O que vai ser feito:
-Entrega de página de perfil versão mobile estática, vídeo apresentação do fluxo de funcionamento do Website e correções nos scripts de procedures solicitadas pelo Back-End
+Irei começar a desenvolver a versão mobile estática da página de perfil e montar um vídeo apresentação do fluxo de funcionamento do Website, além de realizar correções nos scripts de procedures solicitadas pelo Back-End
 
 ### Observações/Impedimentos:
 
