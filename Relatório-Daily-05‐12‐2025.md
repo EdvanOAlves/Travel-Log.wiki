@@ -11,7 +11,7 @@
 Entrega de scripts de procedures adicionais e revisão de outros scripts
 
 ### O que vai ser feito:
-Entrega de página de perfil versão mobile estática e vídeo apresentação do fluxo de funcionamento do Website
+Entrega de página de perfil versão mobile estática, vídeo apresentação do fluxo de funcionamento do Website e correções nos scripts de procedures solicitadas pelo Back-End
 
 ### Observações/Impedimentos:
 
