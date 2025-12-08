@@ -25,10 +25,10 @@ Entrega de página de perfil versão mobile estática, vídeo apresentação do 
 
 ## João Victor
 ### O que foi feito:
-
+Dei continuidade na página do usuário
 
 ### O que vai ser feito:
-
+Irei estilizá-la e estruturar o JS para ela
 
 ### Observações/Impedimentos:
 N/D
