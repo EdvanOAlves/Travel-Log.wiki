@@ -33,4 +33,5 @@ Entrega de página de perfil versão mobile estática, vídeo apresentação do 
 
 ### Observações/Impedimentos:
 N/D
+
 Comentários adicionais:
