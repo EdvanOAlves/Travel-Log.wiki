@@ -166,36 +166,31 @@ Alterar o nickname, senha e excluir a conta são funções que exigem uma verifi
 - Todos os botões devem ter texto ou ícones com significados claros.  
 - O sistema deve garantir contraste adequado entre texto e fundo.
 
-### **RNF004 – Segurança de Acesso**
-- Entradas do usuário devem ser validadas para evitar SQL Injection e XSS.  
-- Apenas usuários autenticados podem acessar páginas internas.  
-
-### RNF005 – Privacidade e Controle de Dados
+### RNF004 – Privacidade e Controle de Dados
 - Posts e viagens definidos como privados devem ser inacessíveis para outros usuários.  
 - Conteúdo associado a contas excluídas deve ficar invisível ao público.  
 - Dados sensíveis (senha e email) nunca devem ser exibidos.
 
-### RNF006 – Manutenabilidade 
+### RNF005 – Manutenabilidade 
 - O código deve ser organizado em camadas e padrões como componentes reutilizáveis, pastas organizadas e comentários em pontos críticos.  
 - O repositório deve conter documentação detalhando o funcionamento (README, pasta /docs, etc).  
 
-### RNF007 – Confiabilidade
+### RNF006 – Confiabilidade
 - O sistema deve exibir mensagens de erro amigáveis ao usuário quando falhas ocorrerem.  
 - Operações sensíveis devem exigir confirmação.  
 - Upload de mídia deve permitir reenvio em caso de falha.
 
-### RNF008 – Disponibilidade
+### RNF007 – Disponibilidade
 - A aplicação deve estar disponível durante os testes e apresentação final.  
 - Deve ser hospedada em ambiente estável (Railway, Vercel, Render ou local).
 
-### RNF009 – Portabilidade
+### RNF008 – Portabilidade
 - Deve funcionar nos navegadores modernos (Chrome, Firefox, Edge).  
 - O layout deve ser responsivo, funcionando em desktop e mobile básico (mínimo 375px de largura).
 
-### RNF010 – Escalabilidade
+### RNF009 – Escalabilidade
 - Não precisa suportar alta demanda, mas deve permitir adição futura de usuários sem reescrita completa.  
 - Tabelas devem ter índices básicos (id, email, nickname).
 
-### RNF011 – Qualidade do Código
+### RNF010 – Qualidade do Código
 - Commits devem ser claros e organizados.  
-- Convenções de nomes devem ser consistentes.
