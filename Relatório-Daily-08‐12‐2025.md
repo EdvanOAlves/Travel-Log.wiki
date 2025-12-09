@@ -10,7 +10,8 @@
 ### O que foi feito:
 Entrega de página de perfil versão mobile estática, vídeo apresentação do fluxo de funcionamento do Website e correções nos scripts de procedures solicitadas pelo Back-End
 
-### O que vai ser feito: Irei desenvolver a camada de modelagem do CRUD referente a tabela de locais
+### O que vai ser feito: 
+Irei desenvolver a camada de modelagem do CRUD referente a tabela de locais
 
 ### Observações/Impedimentos:
 
