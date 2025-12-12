@@ -57,4 +57,6 @@
 
 [Relatório Daily 11/12/2025](https://github.com/EdvanOAlves/Travel-Log/wiki/Relat%C3%B3rio-Daily-11%E2%80%9012%E2%80%902025)
 
+[Relatório Daily 12/12/2025](https://github.com/EdvanOAlves/Travel-Log/wiki/Relat%C3%B3rio-Daily-12%E2%80%9012%E2%80%902025)
+
 
