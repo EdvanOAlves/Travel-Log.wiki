@@ -41,7 +41,7 @@ Também terá a opção de realizar um novo cadastro apertando o botão "Cadastr
 - Nome
 - Email
 - Telefone
-- Nickname/Nome de usuário (que deverá ser único, o sistema irá verificar se já existe um usuário com aquele nickname)
+- Nickname/Nome de usuário
 - Senha
 
 ### RF002: Página inicial/Homepage
@@ -55,14 +55,14 @@ Junto da linha do tempo existirão elementos de acesso para facilitar a navegaç
 - Botão ao rodapé "Novo Log" para registrar um novo post (RF009)
 
 ### RF003: Menu de Navegação
-Uma aba de navegação aside que ficará disponível em todas as páginas após o login, contendo botões de acesso rápido:
-- Home: Retorno a homepage
-- Curtidos: Acesso aos posts curtidos (RF012)
+Uma aba de navegação aside no desktop e um rodapé no mobile, que ficará disponível em todas as páginas após o login, contendo botões de acesso rápido:
+- Home: Retorno a homepage (linha do tempo de posts de autores seguidos pelo usuário)
+- Explorar: Acesso a todos os posts mais recentes (RF012)
 - Favoritos: Acesso aos posts favoritados pelo usuário (RF01)
-- Filtro: Menu expansível que permitirá exibir apenas os posts que atendam a um intervalo de tempo, localização e/ou tipo de viagem inserido pelo usuário
+- Filtro: Menu expansível que permitirá input do usuário de: Data de início, data de fim, localização e/ou tipo de viagem, os itens exibidos irão ser somente aqueles que se adequam aos filtros
 - Container de configurações: campo clicável para acessar a aba de configurações do usuário()
-Ícone de usuário: para ir ao perfil do próprio usuário (RF004)
-- Ícone de Engrenagem: Para acessar as configurações do usuário(RF014)
+- Container de usuário: para ir ao perfil do próprio usuário (RF004)
+- * O acesso das configurações na exibição mobile será pela página de usuário
 
 ### RF004: Página de Perfil
 O sistema terá uma página para o perfil de usuário, onde ele poderá visualizar as viagens e logs(posts), nessa página irá conter
@@ -78,11 +78,11 @@ Conteúdo exibido no corpo na página de perfil quando selecionada a aba "Logs" 
 
 ### RF006 Lista de Viagens(Coleções)
 Conteúdo exibido no corpo na página de perfil quando selecionada a aba "Viagens" na barra de navegação, contendo:
-- Uma exibição das viagens(Coleções) registradas naquele perfil, obedecendo aos filtros aplicados no item "Filtro"(RF003)
+- Uma exibição das viagens(Coleções) registradas naquele perfil
 - Quando no perfil do usuário, irá ser inserido um molde de viagem, com o texto "Registrar viagem", para o usuário poder iniciar o registro de uma nova viagem (RF008)
 - Ao clicar em uma viagem irá acessar uma lista dos logs associados a aquela viagem, exibindo o título dessa viagem, data de inicio e "fim" ao topo (A data de fim pode ser obtida pelo registro de log mais recente)
 - Será possível editar essa viagem nessa navegação detalhada (Alterar título, data de início e foto de thumbnail)
-- Se for uma viagem do usuário irá aparecer um molde de log com o texto "Novo Log", permitindo a criação de um molde já associado com aquela viagem selecionada
+- Se for uma viagem do usuário irá aparecer um molde de log com o texto "Novo Log", permitindo a criação de um post já associado com aquela viagem selecionada
 
 ### RF007 Estatísticas
 Conteúdo exibido no corpo na página de perfil quando selecionada a aba "Estatísticas" na barra de navegação, contendo:
@@ -113,7 +113,7 @@ Ao clicar em um post na lista de viagens, no perfil do usuário ou na aba inicia
 - Fotos e vídeos, disponibilizadas em formato de carrossel (Semelhante ao Instagram)
 - Descrição
 - Caso ele seja o autor do post, será possível editar ao clicar no ícone de um lápis(RF011)
-- Será possível curtir o post, a curtida ficará visível para outros usuários(RF012)
+- Será possível curtir o post, a contagem de curtidas ficará visível para todos os usuários(RF012)
 - Será possível escrever e ler comentários em um post (RF012), os comentários irão incluir o nome de usuário e a foto de perfil do(a) autor(a), além de incluir data e hora de publicação (Ao clicar no nome de usuário ou foto de perfil o usuário será redirecionado para o perfil o autor)
 
 ### RF011: Edição de Posts
@@ -173,24 +173,18 @@ Alterar o nickname, senha e excluir a conta são funções que exigem uma verifi
 
 ### RNF005 – Manutenabilidade 
 - O código deve ser organizado em camadas e padrões como componentes reutilizáveis, pastas organizadas e comentários em pontos críticos.  
-- O repositório deve conter documentação detalhando o funcionamento (README, pasta /docs, etc).  
+- O repositório deve conter documentação detalhando o funcionamento (README, Swagger de endpoints e scripts de recursos banco de dados).  
 
-### RNF006 – Confiabilidade
-- O sistema deve exibir mensagens de erro amigáveis ao usuário quando falhas ocorrerem.  
-- Operações sensíveis devem exigir confirmação.  
-- Upload de mídia deve permitir reenvio em caso de falha.
-
-### RNF007 – Disponibilidade
+### RNF006 – Disponibilidade
 - A aplicação deve estar disponível durante os testes e apresentação final.  
 - Deve ser hospedada em ambiente estável (Railway, Vercel, Render ou local).
 
-### RNF008 – Portabilidade
+### RNF007 – Portabilidade
 - Deve funcionar nos navegadores modernos (Chrome, Firefox, Edge).  
 - O layout deve ser responsivo, funcionando em desktop e mobile básico (mínimo 375px de largura).
 
-### RNF009 – Escalabilidade
+### RNF008 – Escalabilidade
 - Não precisa suportar alta demanda, mas deve permitir adição futura de usuários sem reescrita completa.  
-- Tabelas devem ter índices básicos (id, email, nickname).
 
-### RNF010 – Qualidade do Código
+### RNF009 – Qualidade do Código
 - Commits devem ser claros e organizados.  
