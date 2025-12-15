@@ -69,7 +69,6 @@
 ### tbl_log_midia
 - [PK] id
 - link
-- index
 - [FK] log_id
 
 ### tbl_comentario
@@ -97,5 +96,5 @@
 - [FK] usuario_id
 - [FK] seguidor_id
 
-<img width="2000" height="1120" alt="TraveLog Modelo Logico" src="https://github.com/user-attachments/assets/a28338bb-5853-4cf4-8645-655b83653d54" />
+<img width="2000" height="1120" alt="Travellog Modelo Logico" src="https://github.com/user-attachments/assets/d7ac3963-57e0-4046-87a7-5edf8513b434" />
 
