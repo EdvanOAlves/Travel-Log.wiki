@@ -96,5 +96,5 @@
 - [FK] usuario_id
 - [FK] seguidor_id
 
-<img width="2000" height="1120" alt="Travellog Modelo Logico" src="https://github.com/user-attachments/assets/d7ac3963-57e0-4046-87a7-5edf8513b434" />
+<img width="2000" height="1120" alt="Modelo Logico" src="https://github.com/user-attachments/assets/bac693e2-1e24-4426-9bdf-5251abcc08cc" />
 
